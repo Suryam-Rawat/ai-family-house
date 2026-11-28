@@ -27,9 +27,6 @@ cp .env.example .env
 npm run dev
 ```
 
-## 📡 Live Demo
-
-[Your Hugging Face Spaces URL]
 
 ## 🎯 Why This Project
 
